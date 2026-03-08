@@ -1,7 +1,7 @@
 package ruygoes.dev.gerenciamento_estagio.Dtos.Response;
 
 public record EstagiarioResponse(
-        Long matricula,
+        String matricula,
         String nome,
         String telefone,
         String cpf,

@@ -5,6 +5,7 @@ import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
+import org.hibernate.validator.constraints.br.CPF;
 
 @Entity
 @Getter
@@ -18,7 +19,7 @@ public class Estagiario {
     private Long id;
 
     @Column(unique = true, nullable = false)
-    private Long matricula;
+    private String matricula;
 
     @Column(name = "nome")
     private String nome;
@@ -26,6 +27,7 @@ public class Estagiario {
     @Column(name = "telefone", length = 11)
     private String telefone;
 
+    @CPF
     @Column(name = "cpf", unique = true, nullable = false, length = 11)
     private String cpf;
 
